@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Aswin Lal, digital marketer</title>
+<meta name="claude:search" content="Personal portfolio website of Aswin Lal, a digital marketer. Labelled cursors named after marketing jobs build each section as you scroll. Visitors turn a carousel of client projects, take a sample order, diagnose a falling ad campaign, and find contact details. Dark umber page with ember orange and huge condensed lettering.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Aswin Lal, digital marketer in India working across Meta Ads, Google Ads, SEO, websites and creative. Open to roles abroad.">
+<meta property="og:title" content="Aswin Lal, digital marketer">
+<meta property="og:description" content="Meta Ads, Google Ads, SEO, websites and creative. Open to roles abroad.">
+<meta property="og:type" content="website">
+<link rel="icon" href="logo.png">
+<style>
+@font-face{font-family:"Big Shoulders";src:url(fonts/big-shoulders-display.woff2) format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Hanken";src:url(fonts/hanken-grotesk.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{--bg:#1a0f0c;--deep:#120a08;--rust:#7d2b14;--ember:#ff6a3d;--silver:#e9e6e6;--mute:#bfaea8;--line:#ffffff24;--blue:#4f86f7;--d:"Big Shoulders","Arial Narrow",Impact,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px;background:var(--bg)}
+body{margin:0;position:relative;color-scheme:dark;background:var(--bg);color:var(--silver);font:400 17px/1.55 "Hanken",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,dl,dd,figure{margin:0;padding:0}ul{list-style:none}
+h2{font:900 clamp(54px,8.6vw,116px)/.88 var(--d);text-transform:uppercase;letter-spacing:-.005em}
+h2 b{display:block;font-weight:900;color:var(--ember)}
+h3{font:800 30px/1.02 var(--d)}
+a{color:inherit}
+.w{width:min(1240px,100% - 36px);margin-inline:auto}
+section{padding:clamp(76px,10vw,140px) 0;position:relative}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:48px;padding:0 22px;border-radius:99px;border:1px solid #ffffff3d;background:#ffffff12;color:var(--silver);font:600 16px/1 "Hanken",sans-serif;text-decoration:none;cursor:pointer}
+.btn.hot{background:var(--ember);border-color:var(--ember);color:#220a03}
+.btn:hover{filter:brightness(1.14)}
+:focus-visible{outline:3px solid #ffd9c9;outline-offset:3px}
+.head{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px;align-items:end;margin-bottom:clamp(28px,4vw,56px)}
+.head p{color:var(--mute);max-width:44ch}
+@media(max-width:760px){.head{grid-template-columns:minmax(0,1fr);gap:16px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* the crew: cursors and the frames they draw */
+#stage{position:absolute;inset:0;overflow:clip;pointer-events:none;z-index:40}
+.cur{position:absolute;left:0;top:0;opacity:0;display:flex;align-items:flex-start;will-change:transform}
+.cur svg{width:17px;height:19px;flex:none;filter:drop-shadow(0 2px 3px #0008)}
+.cur b,.cur i{font:700 13px/1 "Hanken",sans-serif;padding:5px 7px;margin-top:13px;border-radius:4px;color:#160c09;white-space:nowrap}
+.cur b{margin-left:-3px;background:var(--c)}
+.cur i{background:#0b0605;color:#fff;font-weight:500;border-radius:0 4px 4px 0;margin-left:-2px}
+.cur i:empty{display:none}
+.fr{position:absolute;border:1.5px solid #fff9;background:#ffc3ac1c}
+.fr u,.fr s{position:absolute;background:var(--blue);color:#fff;font:600 13px/1 "Hanken",sans-serif;padding:3px 6px;text-decoration:none;white-space:nowrap}
+.fr u{left:-1.5px;bottom:100%}.fr s{left:50%;top:100%;transform:translateX(-50%)}
+.live [data-b]:not(.ok){opacity:0}
+.still #stage,[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<style>
+nav{position:fixed;z-index:50;top:14px;left:50%;transform:translateX(-50%);display:flex;align-items:center;gap:2px;padding:5px;border-radius:99px;background:#38211bd9;border:1px solid #ffffff2e;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);max-width:calc(100vw - 20px)}
+nav a{display:flex;align-items:center;min-height:44px;padding:0 15px;border-radius:99px;font-weight:600;font-size:15px;white-space:nowrap;text-decoration:none}
+nav a.on{background:#ffffff2b}
+nav .me{width:44px;padding:0;justify-content:center;background:var(--deep)}nav img{width:27px}
+@media(max-width:480px){nav a{padding:0 10px;font-size:14px}}
+#home{padding:0;min-height:max(660px,100svh);display:grid;overflow:clip;background:radial-gradient(75% 65% at 62% 46%,#8f3115 0,#4c1b0e 45%,transparent 78%),var(--bg)}
+.hero{position:relative;width:min(1400px,100% - 36px);margin:0 auto;padding:88px 0 34px;display:grid;grid-template-rows:auto 1fr;z-index:0}
+.name{display:flex;gap:7.5%;position:relative;z-index:0}
+.name svg{display:block;height:auto;overflow:visible;min-width:0}
+.name svg:nth-of-type(1){flex:2349}.name svg:nth-of-type(2){flex:1196}
+.name path{fill:var(--ember);stroke:#ffd2c0;stroke-width:0;vector-effect:non-scaling-stroke}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.face{filter:drop-shadow(0 0 26px #ff6a3d66);position:absolute;z-index:1;bottom:0;left:59%;height:min(80svh,760px);transform:translateX(-50%)}
+.face img{display:block;height:100%;width:auto;max-width:none;-webkit-mask:linear-gradient(#000 60%,#0000 97%);mask:linear-gradient(#000 60%,#0000 97%)}
+.intro{position:relative;z-index:2;align-self:end;display:grid;grid-template-columns:minmax(0,34%) minmax(0,25%);justify-content:space-between;align-items:end;gap:20px}
+.intro h2{font-size:clamp(38px,4.4vw,64px);line-height:.94;text-transform:none}
+.intro p{margin:14px 0 22px;max-width:40ch}
+.row{display:flex;flex-wrap:wrap;gap:10px}
+.facts li{padding:13px 0;border-top:1px solid #ffffff38;line-height:1.35;font-size:16px}
+.facts b{display:block;font:800 27px/1.1 var(--d);color:#fff}
+@media(max-width:860px){
+.hero{padding-top:84px;padding-bottom:26px}
+.name{flex-direction:column;gap:12px}.name svg{flex:none!important}.name svg:nth-of-type(1){width:100%}.name svg:nth-of-type(2){width:50.9%}
+.face{position:relative;left:auto;bottom:auto;height:auto;transform:none;width:67%;margin:-25% -8% 0 auto}
+.face img{width:100%;height:auto}
+.hero{grid-template-rows:auto auto auto}
+.intro{grid-template-columns:minmax(0,1fr);margin-top:-92px}
+}
+</style>
+<nav aria-label="Main"><a class="me" href="#home" aria-label="Back to the top"><img src="logo.png" alt=""></a><a href="#about">About</a><a href="#work">Work</a><a href="#try">Try it</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<main>
+<section id="home"><div class="hero">
+<h1 class="name"><span class="sr">Aswin Lal</span><svg viewBox="0 0 2349 800" aria-hidden="true"><path pathLength="1" d="M0.0 800.0 111.0 0.0H347.0L458.0 800.0H304.0L287.0 633.0H171.0L154.0 800.0ZM185.0 501.0H273.0L255.0 324.0L243.0 132.0H215.0L203.0 324.0Z"/><path pathLength="1" d="M692.5 810.0Q582.5 810.0 535.8 763.5Q489.0 717.0 484.5 609.0Q484.0 593.0 484.0 573.8Q484.0 554.5 485.0 535.2Q486.0 516.0 488.5 500.0H629.5Q627.5 536.5 627.0 572.0Q626.5 607.5 629.5 637.0Q632.0 661.5 647.2 674.8Q662.5 688.0 692.5 688.0Q722.0 688.0 735.8 674.8Q749.5 661.5 752.5 637.0Q754.5 620.0 755.2 603.2Q756.0 586.5 755.2 569.8Q754.5 553.0 752.5 536.0Q750.5 515.0 739.5 498.0Q728.5 481.0 704.5 475.0L622.5 454.0Q570.5 440.5 540.0 415.2Q509.5 390.0 495.8 352.5Q482.0 315.0 480.5 265.0Q480.0 243.0 480.0 225.8Q480.0 208.5 480.5 190.0Q483.5 118.5 504.8 74.5Q526.0 30.5 571.5 10.2Q617.0 -10.0 692.5 -10.0Q799.0 -10.0 847.0 36.2Q895.0 82.5 899.5 190.0Q900.5 211.5 899.8 242.5Q899.0 273.5 897.5 300.0H753.5Q755.0 265.5 755.5 231.0Q756.0 196.5 754.5 162.0Q754.0 138.0 737.2 125.0Q720.5 112.0 692.5 112.0Q662.5 112.0 648.0 125.0Q633.5 138.0 630.5 162.0Q627.5 187.5 627.5 213.5Q627.5 239.5 630.5 265.0Q633.0 285.0 644.5 301.5Q656.0 318.0 681.5 324.0L752.5 341.0Q808.5 354.5 840.8 380.8Q873.0 407.0 887.2 445.8Q901.5 484.5 903.5 536.0Q904.0 547.5 904.0 560.0Q904.0 572.5 903.5 585.0Q903.0 597.5 902.5 609.0Q898.0 717.0 850.8 763.5Q803.5 810.0 692.5 810.0Z"/><path pathLength="1" d="M1002.0 800.0 926.0 0.0H1077.0L1103.0 366.0L1118.0 668.0H1145.0L1143.0 366.0L1213.0 5.0H1405.0L1475.0 366.0L1473.0 668.0H1500.0L1515.0 366.0L1541.0 0.0H1692.0L1616.0 800.0H1371.0L1334.0 577.0L1322.0 132.0H1296.0L1284.0 577.0L1247.0 800.0Z"/><path pathLength="1" d="M1714.0 800.0V0.0H1864.0V800.0Z"/><path pathLength="1" d="M1886.0 800.0V0.0H2103.0L2163.0 255.0L2218.0 668.0H2244.0L2216.0 343.0L2204.0 0.0H2349.0V800.0H2121.0L2061.0 538.0L2020.0 131.0H1992.0L2018.0 493.0L2031.0 800.0Z"/></svg><svg viewBox="0 0 1196 800" aria-hidden="true"><path pathLength="1" d="M0.0 800.0V0.0H150.0V668.0H347.0V800.0Z"/><path pathLength="1" d="M369.0 800.0 480.0 0.0H716.0L827.0 800.0H673.0L656.0 633.0H540.0L523.0 800.0ZM554.0 501.0H642.0L624.0 324.0L612.0 132.0H584.0L572.0 324.0Z"/><path pathLength="1" d="M849.0 800.0V0.0H999.0V668.0H1196.0V800.0Z"/></svg></h1>
+<div class="face"><img src="portrait.webp" width="894" height="1378" alt="Portrait of Aswin Lal in a striped shirt, looking to the side"></div>
+<div class="intro">
+<div><h2 data-b="Heading">I run the ads and build what they land on</h2>
+<p data-b="Text">Digital marketer in India working across Meta Ads, Google Ads, SEO, websites and creative. Open to roles abroad.</p>
+<div class="row" data-b="Buttons"><a class="btn hot" href="#work">See my work</a><button class="btn" id="skip" type="button">Skip the animation</button></div></div>
+<ul class="facts" data-b="Details"><li><b>Marketing head</b>at an FMCG distribution business</li><li><b>Canada, remotely</b>one client’s website, ads and creative since February 2025</li><li><b>One to two weeks</b>to build the first version of a custom order app</li></ul>
+</div></div></section>
+
+<style>
+#about .g{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(32px,6vw,90px);align-items:start}
+.say{font:600 clamp(25px,3.1vw,42px)/1.2 "Hanken",sans-serif;letter-spacing:-.015em}
+.say em{font-style:normal;color:#ff9b7a}
+.say+p{margin-top:24px;color:var(--mute);max-width:62ch}
+dl.d{margin-top:34px}dl.d div{display:grid;grid-template-columns:7em minmax(0,1fr);gap:12px;padding:14px 0;border-top:1px solid var(--line)}
+dt{color:var(--mute)}dd{font-weight:600}
+@media(max-width:800px){#about .g{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="about"><div class="w g">
+<div><h2 data-b="Heading">The whole <b>chain</b></h2>
+<dl class="d" data-b="Details"><div><dt>Based in</dt><dd>India, willing to relocate</dd></div><div><dt>Looking in</dt><dd>Canada, the Gulf, Europe, the UK and beyond</dd></div><div><dt>Roles</dt><dd>Performance marketing, paid ads, digital marketing, SEO</dd></div><div><dt>Studied</dt><dd>B.Tech Computer Science coursework, through semester 4</dd></div><div><dt>Certified</dt><dd>Digital Marketing Specialist, DigitalX Marketers Academy</dd></div></dl></div>
+<div><p class="say" data-b="Text">When cost per result jumps, the cause can be <em>the ad, the audience or the page</em>. I work on all three, so I can follow the problem to where it starts.</p>
+<p data-b="Text">I check cost and performance every day, and I research a change before reacting to it. I ask the people who do the work what they need before I build anything for them. And I say so when a result is reported rather than measured, or when AI helped me build something.</p></div>
+</div></section>
+
+<style>
+#work{background:linear-gradient(var(--bg),#3a160c 30%,#3a160c 75%,var(--bg));overflow:clip}
+#orbit{position:relative;height:430px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;outline-offset:-4px}
+#orbit:active{cursor:grabbing}
+#orbit>svg{position:absolute;left:50%;top:50%;width:min(1180px,96vw);transform:translate(-50%,-38%)}
+.card{position:absolute;left:50%;top:50%;width:min(370px,76vw);margin:0;padding:0;border:1px solid #ffffff3d;border-radius:14px;overflow:hidden;background:#24130e;color:inherit;text-align:left;font:inherit;cursor:inherit;will-change:transform}
+.card svg{display:block;width:100%}
+.card span{display:block;padding:15px 18px 18px;font-size:15px;line-height:1.4;color:var(--mute)}
+.card b{display:block;font:800 29px/1.05 var(--d);color:#fff;margin-bottom:4px}
+.card.on{border-color:var(--ember);box-shadow:0 0 70px #ff6a3d4d}
+.turn{display:flex;justify-content:center;align-items:center;gap:14px;margin:12px 0 38px}
+.turn .btn{width:52px;height:52px;padding:0}.turn svg{width:20px}
+.turn output{min-width:5em;text-align:center;font-weight:600}
+#case{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,4fr);gap:clamp(22px,4vw,56px);border-top:1px solid #ffffff38;padding-top:26px}
+#case h3{font-size:clamp(34px,4vw,52px)}#case h4{margin:0 0 8px;font:700 17px/1.3 "Hanken",sans-serif;color:#ff9b7a}
+#case li{padding:6px 0 6px 20px;position:relative}#case li::before{content:"";position:absolute;left:0;top:16px;width:8px;height:8px;border-radius:50%;background:var(--ember)}
+#case .m{color:var(--mute);margin:10px 0 18px}
+.also{margin-top:52px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:26px;font-size:16px;color:var(--mute)}
+.also b{display:block;color:#fff;font:800 24px/1.1 var(--d);margin-bottom:6px}
+@media(max-width:860px){#case{grid-template-columns:minmax(0,1fr)}.also{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}#orbit{height:400px}}
+@media(max-width:440px){.also{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="work"><div class="w">
+<div class="head"><h2 data-b="Heading">Real clients, <b>real work</b></h2><p data-b="Text">Drag the ring, or tap a card. The pictures are illustrations. I publish no figures here that I can’t back up.</p></div></div>
+<div id="orbit" tabindex="0" role="group" aria-label="Projects. Use the left and right arrow keys to turn." data-b="Projects"><svg viewBox="0 0 1180 330" fill="none" stroke="#ff6a3d" aria-hidden="true"><ellipse cx="590" cy="165" rx="585" ry="150" opacity=".5"/><ellipse cx="590" cy="165" rx="520" ry="122" opacity=".28"/><ellipse cx="590" cy="165" rx="440" ry="92" opacity=".16"/></svg></div>
+<div class="w"><div class="turn"><button class="btn" id="prev" type="button" aria-label="Previous project"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M13 3 6 10l7 7"/></svg></button><output id="nth"></output><button class="btn" id="next" type="button" aria-label="Next project"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m7 3 7 7-7 7"/></svg></button></div>
+<div id="case" aria-live="polite" data-b="Case study"></div>
+<div class="also" data-b="More work"><p><b>Alpha Tours and Travels</b>Website content, structure and Google Business Profile.</p><p><b>Kerala Pest Control Solutions</b>Site structure, content and SEO direction. A colleague built the site.</p><p><b>Zedgo</b>Logo and brand collateral for an FMCG sub-brand.</p><p><b>Entertainment client</b>Social media, content and video editing for an international personal brand.</p></div>
+</div></section>
+
+<style>
+#try{background:var(--ember);color:#210a04}
+#try h2 b{color:#fff}#try .head p{color:#3b1207}
+.lab{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:start}
+.lab h3{font-size:clamp(34px,3.6vw,48px)}.lab .p{margin:8px 0 22px;max-width:52ch}
+.panel{background:var(--bg);color:var(--silver);border-radius:10px;padding:clamp(18px,2.4vw,30px)}
+.panel small{display:block;font-size:14px;color:var(--mute);margin-top:16px}
+.sl{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:7px 0}.sl output{font-weight:700}
+input[type=range]{grid-column:1/-1;width:100%;height:32px;margin:0;accent-color:var(--ember);background:none}
+.fn{margin:16px 0}.fn div{position:relative;height:38px;margin:5px 0;background:#ffffff0d;display:flex;align-items:center;justify-content:space-between;padding:0 12px;font-size:15px}
+.fn i{position:absolute;inset:0 auto 0 0;background:#a53d1e;transition:width .35s}.fn span{position:relative;font-weight:600}
+.big{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}.big b{font:900 76px/.95 var(--d);color:var(--ember)}
+#why{min-height:4.8em;margin-top:8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.seg .btn{min-height:44px;padding:0 15px;font-size:15px}.seg .btn[aria-pressed=true]{background:var(--silver);color:#210a04}
+.it{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;padding:10px 0;border-top:1px solid var(--line)}.it span{color:var(--mute);font-size:15px;display:block}
+.st{display:flex;align-items:center}.st button{width:44px;height:44px;border-radius:50%;border:1px solid #ffffff3d;background:#ffffff12;color:#fff;font:600 20px/1 "Hanken"}.st output{width:38px;text-align:center;font-weight:700}
+.msg{white-space:pre-wrap;background:#d9f7c9;color:#10240c;padding:14px 16px;border-radius:12px 12px 2px 12px;margin:16px 0;font-size:15px;line-height:1.45;overflow-wrap:anywhere}
+input:not([type=range]),textarea{width:100%;min-height:48px;padding:11px 14px;border-radius:8px;border:1px solid #ffffff3d;background:#0d0706;color:#fff;font:400 16px/1.4 "Hanken",sans-serif}
+label{font-weight:600;font-size:15px}
+@media(max-width:860px){.lab{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="try"><div class="w">
+<div class="head"><h2 data-b="Heading">Don’t read it. <b>Use it.</b></h2><p data-b="Text">Two small working demos of how I think: finding what broke in a campaign, and turning a sales team’s order process into a tool.</p></div>
+<div class="lab">
+<div data-b="Demo"><h3>Find what broke</h3><p class="p">Break the campaign with a button, then see which number moved and where I’d look first.</p>
+<div class="panel"><div class="seg" id="brk"></div><div id="sl"></div><div class="fn" id="fn"></div><div class="big"><b id="cpr"></b><span>per result</span></div><p id="why" aria-live="polite"></p><small>Sample numbers, not client data.</small></div></div>
+<div data-b="Demo"><h3>Take an order</h3><p class="p">A tiny taste of Alpha Flow, the order app I built: pick a price type, add stock, and the WhatsApp order writes itself.</p>
+<div class="panel"><div class="seg" id="tier"></div><label for="shop">Shop name</label><input id="shop" value="Sample Stores" maxlength="40" autocomplete="off"><div id="items" style="margin-top:14px"></div><div class="msg" id="msg"></div><div class="row"><button class="btn hot" id="copy" type="button">Copy order</button><button class="btn" id="clear" type="button">Clear</button></div><small>Made-up products and prices, not the real app or its data.</small></div></div>
+</div></div></section>
+
+<style>
+#skills{background:radial-gradient(60% 50% at 88% 20%,#5a2110,transparent),var(--bg)}
+.kit li{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,5fr);gap:10px 36px;padding:26px 0;border-top:1px solid #ffffff38;align-items:start}
+.kit h3{font-size:clamp(34px,3.8vw,50px)}.kit p{color:var(--mute)}
+.chips{display:flex;flex-wrap:wrap;gap:7px}.chips span{border:1px solid #ffffff42;border-radius:99px;padding:5px 13px;font-size:15px}
+@media(max-width:800px){.kit li{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section id="skills"><div class="w"><div class="head"><h2 data-b="Heading">The <b>toolkit</b></h2><p data-b="Text">Ads bring people in. The rest decides whether they stay, trust the business and get in touch.</p></div><ul class="kit" id="kit"></ul></div></section>
+
+<style>
+#journey{background:linear-gradient(var(--bg),var(--deep))}
+#road{position:relative;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+#road>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+#road li,#road>div{position:relative;padding-top:44px}
+#road>div:nth-of-type(odd){margin-top:46px}
+#road .dot{position:absolute;left:4px;top:8px;width:20px;height:20px;border-radius:50%;background:var(--ember);border:4px solid #fff}
+#road h3{font-size:36px;color:var(--ember)}#road h4{margin:6px 0;font:700 18px/1.25 "Hanken",sans-serif}#road p{font-size:16px;color:var(--mute)}
+@media(max-width:860px){#road{grid-template-columns:minmax(0,1fr);gap:34px}#road>div{padding:0 0 0 48px;margin:0!important}}
+</style>
+<section id="journey"><div class="w"><div class="head"><h2 data-b="Heading">How I <b>got here</b></h2><p data-b="Text">From computer science classes to leading marketing, with one Canadian client alongside since early 2025.</p></div><div id="road"><svg fill="none" stroke="#ff6a3d" stroke-width="3" aria-hidden="true"><path id="way" pathLength="1" stroke-dasharray="1"/></svg></div></div></section>
+
+<style>
+#contact{background:radial-gradient(70% 42% at 75% 42%,#7d2b14,transparent 78%),var(--deep);padding-bottom:40px;overflow:clip}
+.reach{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(26px,5vw,72px);align-items:center}
+.reach h2{margin-bottom:20px}.ways{margin:26px 0}
+.ways li{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 14px;padding:10px 0;border-top:1px solid #ffffff38}.ways b{font-weight:600;overflow-wrap:anywhere}
+#swarm{width:100%;height:430px;display:block;touch-action:pan-y}
+.cap{text-align:center;font-size:15px;color:var(--mute)}
+form{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin-top:44px;background:#ffffff0f;border:1px solid #ffffff2e;border-radius:14px;padding:clamp(18px,3vw,34px)}
+form>*{grid-column:1/-1}form>.h{grid-column:auto}form label{display:block;margin-bottom:6px}
+footer{margin-top:80px}footer .name{gap:4%}
+footer .name path{fill:#ff6a3d0a;stroke:#ff8f6c;stroke-width:1.5;stroke-dasharray:.14 .06;animation:run 7s linear infinite;filter:drop-shadow(0 0 7px #ff6a3d)}
+@keyframes run{to{stroke-dashoffset:-1}}
+.end{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px 24px;margin-top:26px;color:var(--mute);font-size:15px}
+.end a,.end button{display:inline-flex;align-items:center;min-height:44px;background:none;border:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer;padding:0}
+@media(max-width:800px){.reach,form{grid-template-columns:minmax(0,1fr)}form>.h{grid-column:1/-1}#swarm{height:320px}footer .name{flex-direction:row}footer .name svg:nth-of-type(n){flex:2349!important;width:auto}footer .name svg:nth-of-type(2){flex:1196!important}}
+</style>
+<section id="contact"><div class="w">
+<div class="reach"><div><h2 data-b="Heading">Let’s get <b>to work</b></h2><p data-b="Text">I’m open to performance marketing, paid ads and digital marketing roles, in India or abroad. Tell me about yours.</p>
+<ul class="ways" data-b="Links"><li><b>2000bornaswin@gmail.com</b><span class="row"><a class="btn" href="mailto:2000bornaswin@gmail.com">Email</a><button class="btn" type="button" data-copy="2000bornaswin@gmail.com">Copy</button></span></li><li><b>+91 79072 27637</b><span class="row"><a class="btn" href="tel:+917907227637">Call</a><button class="btn" type="button" data-copy="+917907227637">Copy</button></span></li><li><b>linkedin.com/in/aswinlalonline</b><a class="btn" href="https://www.linkedin.com/in/aswinlalonline" target="_blank" rel="noopener">Open LinkedIn</a></li><li><b>Résumé (PDF)</b><span class="row"><a class="btn" href="resumes/Aswin_Lal_Resume_Performance_Marketing.pdf" download>Performance</a><a class="btn" href="resumes/Aswin_Lal_Resume_Digital_Marketing.pdf" download>Digital</a></span></li></ul></div>
+<div><canvas id="swarm" aria-hidden="true"></canvas><p class="cap">The crew that built this page. Move or drag through them.</p></div></div>
+<form data-b="Form" id="hi"><h3>Write to me</h3><div class="h"><label for="fn1">Your name</label><input id="fn1" autocomplete="name"></div><div class="h"><label for="fc">Company</label><input id="fc" autocomplete="organization"></div><div><label for="fm">What’s the role or project?</label><textarea id="fm" rows="3"></textarea></div><div class="row"><a class="btn hot" id="wa" target="_blank" rel="noopener" href="https://wa.me/917907227637">Open in WhatsApp</a><button class="btn" type="button" id="cm">Copy message</button></div></form>
+<footer><div class="name" aria-hidden="true"><svg viewBox="0 0 2349 800" aria-hidden="true"><path pathLength="1" d="M0.0 800.0 111.0 0.0H347.0L458.0 800.0H304.0L287.0 633.0H171.0L154.0 800.0ZM185.0 501.0H273.0L255.0 324.0L243.0 132.0H215.0L203.0 324.0Z"/><path pathLength="1" d="M692.5 810.0Q582.5 810.0 535.8 763.5Q489.0 717.0 484.5 609.0Q484.0 593.0 484.0 573.8Q484.0 554.5 485.0 535.2Q486.0 516.0 488.5 500.0H629.5Q627.5 536.5 627.0 572.0Q626.5 607.5 629.5 637.0Q632.0 661.5 647.2 674.8Q662.5 688.0 692.5 688.0Q722.0 688.0 735.8 674.8Q749.5 661.5 752.5 637.0Q754.5 620.0 755.2 603.2Q756.0 586.5 755.2 569.8Q754.5 553.0 752.5 536.0Q750.5 515.0 739.5 498.0Q728.5 481.0 704.5 475.0L622.5 454.0Q570.5 440.5 540.0 415.2Q509.5 390.0 495.8 352.5Q482.0 315.0 480.5 265.0Q480.0 243.0 480.0 225.8Q480.0 208.5 480.5 190.0Q483.5 118.5 504.8 74.5Q526.0 30.5 571.5 10.2Q617.0 -10.0 692.5 -10.0Q799.0 -10.0 847.0 36.2Q895.0 82.5 899.5 190.0Q900.5 211.5 899.8 242.5Q899.0 273.5 897.5 300.0H753.5Q755.0 265.5 755.5 231.0Q756.0 196.5 754.5 162.0Q754.0 138.0 737.2 125.0Q720.5 112.0 692.5 112.0Q662.5 112.0 648.0 125.0Q633.5 138.0 630.5 162.0Q627.5 187.5 627.5 213.5Q627.5 239.5 630.5 265.0Q633.0 285.0 644.5 301.5Q656.0 318.0 681.5 324.0L752.5 341.0Q808.5 354.5 840.8 380.8Q873.0 407.0 887.2 445.8Q901.5 484.5 903.5 536.0Q904.0 547.5 904.0 560.0Q904.0 572.5 903.5 585.0Q903.0 597.5 902.5 609.0Q898.0 717.0 850.8 763.5Q803.5 810.0 692.5 810.0Z"/><path pathLength="1" d="M1002.0 800.0 926.0 0.0H1077.0L1103.0 366.0L1118.0 668.0H1145.0L1143.0 366.0L1213.0 5.0H1405.0L1475.0 366.0L1473.0 668.0H1500.0L1515.0 366.0L1541.0 0.0H1692.0L1616.0 800.0H1371.0L1334.0 577.0L1322.0 132.0H1296.0L1284.0 577.0L1247.0 800.0Z"/><path pathLength="1" d="M1714.0 800.0V0.0H1864.0V800.0Z"/><path pathLength="1" d="M1886.0 800.0V0.0H2103.0L2163.0 255.0L2218.0 668.0H2244.0L2216.0 343.0L2204.0 0.0H2349.0V800.0H2121.0L2061.0 538.0L2020.0 131.0H1992.0L2018.0 493.0L2031.0 800.0Z"/></svg><svg viewBox="0 0 1196 800" aria-hidden="true"><path pathLength="1" d="M0.0 800.0V0.0H150.0V668.0H347.0V800.0Z"/><path pathLength="1" d="M369.0 800.0 480.0 0.0H716.0L827.0 800.0H673.0L656.0 633.0H540.0L523.0 800.0ZM554.0 501.0H642.0L624.0 324.0L612.0 132.0H584.0L572.0 324.0Z"/><path pathLength="1" d="M849.0 800.0V0.0H999.0V668.0H1196.0V800.0Z"/></svg></div><div class="end"><span>Aswin Lal, India. It’s <span id="clock"></span> here.</span><button type="button" id="again">Replay the build</button><a href="#home">Back to top</a></div></footer>
+</div></section>
+</main>
+<div id="stage" aria-hidden="true"></div>
+<script src="gsap.min.js"></script>
+<script>
+{
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],root=document.documentElement;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';'),rnd=(a,b)=>a+Math.random()*(b-a);
+let calm=matchMedia('(prefers-reduced-motion:reduce)').matches||!window.gsap;
+
+/* ---------- content ---------- */
+const S='stroke="#fff" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"';
+const art={
+spa:`<rect width="370" height="200" fill="#1f4e5f"/><rect y="146" width="370" height="54" fill="#143844"/><circle cx="300" cy="46" r="24" fill="#ffd08a"/><path d="M62 140v-26q2-14 18-17l40-8 32-29q8-7 20-7h62q12 0 20 9l24 27 28 7q14 4 14 18v26z" fill="#ff6a3d"/><path d="M134 88l26-23q5-5 13-5h22v28zM204 60h28q8 0 13 6l19 22h-60z" fill="#bfe9f2"/><path d="M62 118h258" stroke="#a63a19" stroke-width="3"/><g fill="#12100f"><circle cx="116" cy="142" r="23"/><circle cx="268" cy="142" r="23"/></g><g fill="#d8dde2"><circle cx="116" cy="142" r="11"/><circle cx="268" cy="142" r="11"/></g><g fill="#fff"><circle cx="92" cy="92" r="13"/><circle cx="110" cy="82" r="17"/><circle cx="131" cy="74" r="11"/><circle cx="154" cy="50" r="13"/><circle cx="174" cy="43" r="16"/><circle cx="195" cy="48" r="11"/><circle cx="292" cy="88" r="12"/><circle cx="308" cy="96" r="9"/></g><g fill="none" stroke="#bfe9f2" stroke-width="4" stroke-linecap="round"><path d="M22 60l34 22M18 86l34 10M34 38l30 28"/></g>`,
+flow:`<rect width="370" height="200" fill="#4a1a5e"/><g transform="translate(64 16) rotate(-5 60 90)"><rect width="122" height="200" rx="14" fill="#0f0a12"/><rect x="7" y="9" width="108" height="184" rx="8" fill="#f7f1ff"/><rect x="7" y="9" width="108" height="28" rx="8" fill="#ff6a3d"/><path d="M17 23h44" ${S}/><g fill="#d9c8ea"><rect x="15" y="46" width="24" height="24" rx="4"/><rect x="15" y="78" width="24" height="24" rx="4"/><rect x="15" y="110" width="24" height="24" rx="4"/></g><path d="M47 54h38M47 86h30M47 118h42" stroke="#4a1a5e" stroke-width="5" stroke-linecap="round"/><path d="M47 64h22M47 96h26M47 128h18" stroke="#b49bc9" stroke-width="4" stroke-linecap="round"/><rect x="15" y="146" width="92" height="22" rx="11" fill="#4a1a5e"/></g><path d="M212 52h118q10 0 10 10v66q0 10-10 10h-96l-22 18z" fill="#d9f7c9"/><path d="M230 74h74M230 92h88M230 110h52" stroke="#2c6b22" stroke-width="6" stroke-linecap="round"/><path d="M300 124l7 7 14-15" fill="none" stroke="#2f8bd8" stroke-width="4"/>`,
+cabs:`<rect width="370" height="200" fill="#f0d9a8"/><path d="M0 34h370M0 150h370M70 0v200M214 0v200M320 0 260 200" stroke="#fff" stroke-width="15"/><path d="M0 96q90-30 160 8t210-20" fill="none" stroke="#7fc1d8" stroke-width="20"/><rect x="88" y="50" width="104" height="26" fill="#c9d99a"/><g fill="#d5401b" stroke="#fff" stroke-width="3"><path id="pn" d="M70 66C52 42 50 34 50 28a20 20 0 0140 0c0 6-2 14-20 38z"/><path d="M214 128c-18-24-20-32-20-38a20 20 0 0140 0c0 6-2 14-20 38z"/><path d="M322 74c-18-24-20-32-20-38a20 20 0 0140 0c0 6-2 14-20 38z"/></g><g fill="#fff"><circle cx="70" cy="28" r="7"/><circle cx="214" cy="90" r="7"/><circle cx="322" cy="36" r="7"/></g><path d="M80 168v-14l16-4 11-14h38l12 14 17 4v14z" fill="#1b1412"/><path d="M103 150l8-10h12v10zM128 140h14l8 10h-22z" fill="#f0d9a8"/><rect x="116" y="126" width="20" height="8" fill="#ffc93c"/><circle cx="100" cy="169" r="9" fill="#555"/><circle cx="154" cy="169" r="9" fill="#555"/>`,
+sofa:`<rect width="370" height="200" fill="#1d5a49"/><rect y="150" width="370" height="50" fill="#143f34"/><rect x="118" y="20" width="60" height="44" fill="#f3e6d0"/><path d="M124 58l18-22 12 13 8-8 12 17z" fill="#ff6a3d"/><path d="M296 150V66" stroke="#e8c98f" stroke-width="5"/><path d="M272 68l12-34h26l12 34z" fill="#ffd98f"/><rect x="66" y="78" width="188" height="58" rx="16" fill="#e2572d"/><rect x="50" y="98" width="34" height="56" rx="13" fill="#ff7c50"/><rect x="236" y="98" width="34" height="56" rx="13" fill="#ff7c50"/><rect x="82" y="112" width="77" height="32" rx="8" fill="#ff8f66"/><rect x="161" y="112" width="77" height="32" rx="8" fill="#ff8f66"/><rect x="100" y="86" width="32" height="32" rx="6" transform="rotate(9 116 102)" fill="#ffe2b0"/><path d="M62 154v12M258 154v12" stroke="#e8c98f" stroke-width="6"/><rect x="282" y="164" width="72" height="24" rx="12" fill="#fff"/><path d="M296 176h44" stroke="#1d5a49" stroke-width="5" stroke-linecap="round"/>`,
+hub:`<rect width="370" height="200" fill="#20336b"/><g stroke="#8fa8f0" stroke-width="3"><path d="M185 100 66 46M185 100 58 144M185 100 140 24M185 100 150 178M185 100 250 26M185 100 312 60M185 100 306 146M185 100 236 176"/></g><g fill="#f4f1ff"><rect x="40" y="32" width="52" height="28" rx="4"/><rect x="32" y="130" width="52" height="28" rx="4"/><rect x="114" y="10" width="52" height="28" rx="4"/><rect x="124" y="164" width="52" height="28" rx="4"/><rect x="224" y="12" width="52" height="28" rx="4"/><rect x="286" y="46" width="52" height="28" rx="4"/><rect x="280" y="132" width="52" height="28" rx="4"/><rect x="210" y="162" width="52" height="28" rx="4"/></g><circle cx="185" cy="100" r="40" fill="#ff6a3d"/><path d="M161 96l24-12 24 12-24 12zM170 103v11q15 9 30 0v-11" fill="#fff"/>`};
+const P=[
+{a:'spa',n:'Home Spot Auto Spa',s:'Website, ads and creative for a Canadian car detailer',m:'Mobile car detailing, Greater Toronto Area. Remote, since February 2025.',d:['Built the website, set up its domain and hosting, and created the business profiles','Run Meta Ads and Google Ads, checked daily','Make the graphics, brochures, business cards and edited video','Manage social media'],r:'The client set an income target for the first month of Meta Ads. As reported, the business passed it.',l:'https://homespotautospa.com/'},
+{a:'flow',n:'Alpha Flow',s:'A custom order app for an FMCG distributor',m:'Independent build, using AI-assisted coding with Claude and my own coding knowledge.',d:['Gathered the requirements from the sales manager','Product catalogue with retail, wholesale and MRP pricing, plus schemes','Order creation, customer creation and sales rep workflows','WhatsApp order generation'],r:'First version working in about one to two weeks, then refined with feedback from the business. Walkthrough on request.',t:1},
+{a:'cabs',n:'Arrow Cabs',s:'Local search across three branches',m:'NRI car rental and airport taxi service. Client of Urbanzi Solutions, 2025 to 2026.',d:['Optimised the website for search','Managed Google Business Profiles for three branches','Tracked calls and profile performance','Kept weekly records in Google Sheets to decide what to do next'],r:'One weekly record made it much easier to link a change in profile activity to the work behind it.'},
+{a:'sofa',n:'Joseco Furnitures',s:'Meta Ads for a furniture business',m:'Client of Urbanzi Solutions, 2025 to 2026.',d:['Managed the Meta Ads campaigns','Took this on beyond my SEO Analyst role at the agency'],r:'Campaign figures belong to the client, so they aren’t published here.'},
+{a:'hub',n:'Education website',s:'Site structure and content planned for search',m:'An educational institution, name withheld. Client of Urbanzi Solutions, 2025 to 2026.',d:['Planned the page hierarchy as main hub pages with supporting pages around them','Wrote the content to fit that structure'],r:'Settling the structure before writing keeps pages from competing with each other in search.'}];
+const K=[['Paid media','Campaign setup and monitoring, lead generation, cost-per-result analysis and troubleshooting.','Meta Ads,Google Ads'],['SEO and local search','On-page, off-page, technical and local SEO, keyword and competitor research, hub-and-spoke planning.','Google Business Profile,Semrush,Ahrefs,Moz,Ubersuggest,WriterZen,SpyFu'],['Web','Domains, hosting, site structure, content, and web apps built with AI-assisted development.','WordPress,Claude AI'],['Creative and video','Ads, brochures, logos, business cards, social content and edited video.','Photoshop,Illustrator,Canva,Premiere Pro,After Effects,DaVinci Resolve,CapCut'],['Reporting','Weekly performance records that show what changed and what was done about it.','Google Sheets']];
+const J=[['2023','B.Tech Computer Science','Vidya Academy of Science and Technology Technical Campus, Kilimanoor. Coursework through semester 4.'],['Feb 2025','Home Spot Auto Spa','Started freelancing for the Canadian business. Still running its web, ads and creative.'],['Jul 2025','Intern, Bluepin Digital','Meta Ads, Google Ads and keyword research. Finished CDMS training in September.'],['Sep 2025','SEO Analyst, Urbanzi Solutions','Started in SEO, grew into paid ads, creative, content and reporting for several clients.'],['May 2026','Digital Marketing Head','Lead marketing for an FMCG distribution business, and built its order app.']];
+$('#kit').innerHTML=K.map(k=>`<li data-b="Skill"><h3>${k[0]}</h3><p>${k[1]}</p><div class="chips">${k[2].split(',').map(c=>`<span>${c}</span>`).join('')}</div></li>`).join('');
+$('#road').insertAdjacentHTML('beforeend',J.map(j=>`<div><span class="dot"></span><div data-b="Milestone"><h3>${j[0]}</h3><h4>${j[1]}</h4><p>${j[2]}</p></div></div>`).join(''));
+
+/* ---------- project ring ---------- */
+const orb=$('#orbit'),N=P.length;let rot=0,goal=0,cur=-1,vis=false;
+orb.insertAdjacentHTML('beforeend',P.map((p,i)=>`<button class="card" type="button" tabindex="-1" data-i="${i}"><svg viewBox="0 0 370 200" aria-hidden="true">${art[p.a]}</svg><span><b>${p.n}</b>${p.s}</span></button>`).join(''));
+const cards=$$('.card');
+const place=()=>{const W=orb.clientWidth,rx=Math.min(455,W*.42);cards.forEach((c,i)=>{const a=(i-rot)/N*Math.PI*2,z=(Math.cos(a)+1)/2,k=.5+.5*z;c.style.transform=`translate(-50%,-50%) translate(${Math.sin(a)*rx}px,${(z-.86)*92}px) scale(${k})`;c.style.zIndex=Math.round(z*100);c.style.filter=z>.97?'none':`brightness(${.38+.6*z}) blur(${((1-z)*2.6).toFixed(1)}px)`})};
+const pick=()=>{const i=((Math.round(goal)%N)+N)%N;if(i===cur)return;cur=i;const p=P[i];cards.forEach((c,j)=>c.classList.toggle('on',j===i));$('#nth').textContent=`${i+1} of ${N}`;
+$('#case').innerHTML=`<div><h3>${p.n}</h3><p class="m">${p.m}</p>${p.l?`<a class="btn" href="${p.l}" target="_blank" rel="noopener">Visit the site</a>`:p.t?'<a class="btn hot" href="#try">Try a mini version</a>':''}</div><div><h4>What I did</h4><ul>${p.d.map(x=>`<li>${x}</li>`).join('')}</ul></div><div><h4>What came of it</h4><p>${p.r}</p></div>`};
+const spin=()=>{rot+=(goal-rot)*(calm?1:.13);if(Math.abs(goal-rot)<.001)rot=goal;place();raf=rot===goal&&!drag?0:requestAnimationFrame(spin)};let raf=0,drag=null;
+const go=()=>{pick();if(!raf)raf=requestAnimationFrame(spin)};
+orb.addEventListener('pointerdown',e=>{drag={x:e.clientX,g:goal,m:0}});
+addEventListener('pointermove',e=>{if(!drag)return;const d=e.clientX-drag.x;if(Math.abs(d)>6)drag.m=1;goal=drag.g-d/(orb.clientWidth*.32);go()});
+const drop=()=>{if(!drag)return;goal=Math.round(goal);const m=drag.m;drag=null;go();if(m){orb.dataset.m=1;setTimeout(()=>delete orb.dataset.m,50)}};
+addEventListener('pointerup',drop);addEventListener('pointercancel',drop);
+const step=n=>{goal=Math.round(goal)+n;go()};
+orb.addEventListener('click',e=>{const c=e.target.closest('.card');if(!c||orb.dataset.m)return;let d=(+c.dataset.i-cur+N)%N;if(d>N/2)d-=N;step(d)});
+orb.addEventListener('keydown',e=>{const d={ArrowLeft:-1,ArrowRight:1}[e.key];if(d){e.preventDefault();step(d)}});
+$('#prev').onclick=()=>step(-1);$('#next').onclick=()=>step(1);
+
+/* ---------- demos ---------- */
+const st={ad:{spend:1000,cpm:120,ctr:1.6,cv:8},b:'ok',tier:'Retail',q:[2,10,0]};
+const inr=(n,d=0)=>'₹'+n.toLocaleString('en-IN',{maximumFractionDigits:d,minimumFractionDigits:d});
+const SL=[['spend','Daily spend',200,5000,100,v=>inr(v)],['cpm','Cost per 1,000 views',40,400,5,v=>inr(v)],['ctr','People who click',.2,4,.1,v=>v.toFixed(1)+'%'],['cv','Visitors who enquire',1,20,.5,v=>v.toFixed(1)+'%']];
+const BR={ok:['Healthy',{cpm:120,ctr:1.6,cv:8},'A steady day. I note the numbers so tomorrow has something to be compared with.'],ad:['Tired ad',{cpm:120,ctr:.6,cv:8},'Views cost the same but fewer people click, so the ad has stopped working. I’d refresh the creative and the opening line before touching the budget.'],page:['Weak page',{cpm:120,ctr:1.6,cv:2.5},'Clicks are fine but enquiries dropped, so the ad isn’t the problem. I’d open the landing page on a phone and check speed, the form and whether it matches the ad.'],bid:['Pricey audience',{cpm:310,ctr:1.6,cv:8},'Clicks and enquiries hold, but every view costs more. I’d look at audience size, overlap and competition for the same people.'],own:['','','Your own mix. Change one slider at a time to see how strongly each one moves the cost.']};
+$('#brk').innerHTML=Object.entries(BR).filter(b=>b[1][0]).map(([k,b])=>`<button class="btn" type="button" data-k="${k}">${b[0]}</button>`).join('');
+$('#sl').innerHTML=SL.map(s=>`<div class="sl"><label for="s-${s[0]}">${s[1]}</label><output for="s-${s[0]}"></output><input type="range" id="s-${s[0]}" min="${s[2]}" max="${s[3]}" step="${s[4]}"></div>`).join('');
+$('#fn').innerHTML='<div><i></i><span>Views</span><span></span></div><div><i></i><span>Clicks</span><span></span></div><div><i></i><span>Enquiries</span><span></span></div>';
+const ads=()=>{const a=st.ad,v=a.spend/a.cpm*1000,c=v*a.ctr/100,r=c*a.cv/100;SL.forEach(s=>{const e=$('#s-'+s[0]);e.value=a[s[0]];e.previousElementSibling.textContent=s[5](a[s[0]])});
+[[v,100],[c,Math.min(100,a.ctr/4*92)],[r,Math.min(100,a.ctr/4*a.cv/20*92)]].forEach(([n,w],i)=>{const d=$('#fn').children[i];d.firstChild.style.width=Math.max(2,w)+'%';d.lastChild.textContent=n.toLocaleString('en-IN',{maximumFractionDigits:n<20?1:0})});
+$('#cpr').textContent=inr(a.spend/r);$('#why').textContent=BR[st.b][2];$$('#brk .btn').forEach(b=>b.setAttribute('aria-pressed',b.dataset.k===st.b))};
+$('#brk').onclick=e=>{const k=e.target.dataset.k;if(k){st.b=k;Object.assign(st.ad,BR[k][1]);ads();call(k==='page'?6:k==='ad'?4:1,$('#cpr'),k==='ok'?'all good':'found it')}};
+$('#sl').oninput=e=>{st.ad[e.target.id.slice(2)]=+e.target.value;if(e.target.id!=='s-spend')st.b='own';ads()};
+const G=[['Coconut biscuits, 100 g',[20,17,22]],['Tea powder, 250 g',[95,84,105]],['Dish soap bar',[12,10,14]]],T=['Retail','Wholesale','MRP'];
+$('#tier').innerHTML=T.map(t=>`<button class="btn" type="button">${t}</button>`).join('');
+$('#items').innerHTML=G.map((g,i)=>`<div class="it"><div>${g[0]}<span></span></div><div class="st"><button type="button" data-i="${i}" data-d="-1" aria-label="One less, ${g[0]}">−</button><output></output><button type="button" data-i="${i}" data-d="1" aria-label="One more, ${g[0]}">+</button></div></div>`).join('');
+const text=()=>{const t=T.indexOf(st.tier);let sum=0;const l=G.map((g,i)=>{const q=st.q[i],f=Math.floor(q/10);sum+=q*g[1][t];return q?`${q} × ${g[0]}${f?` (+${f} free)`:''}: ${inr(q*g[1][t])}`:''}).filter(Boolean);return l.length?`New order: ${$('#shop').value.trim()||'Shop'}\nPrice type: ${st.tier}\n\n${l.join('\n')}\n\nTotal: ${inr(sum)}`:'Add a product to start the order.'};
+const order=()=>{const t=T.indexOf(st.tier);[...$('#tier').children].forEach(b=>b.setAttribute('aria-pressed',b.textContent===st.tier));[...$('#items').children].forEach((d,i)=>{d.querySelector('span').textContent=inr(G[i][1][t])+' each. Buy 10, get 1 free';d.querySelector('output').textContent=st.q[i]});$('#msg').textContent=text();$('#copy').disabled=!st.q.some(Boolean)};
+$('#tier').onclick=e=>{if(T.includes(e.target.textContent)){st.tier=e.target.textContent;order()}};
+$('#items').onclick=e=>{const b=e.target.closest('button');if(b){const i=+b.dataset.i;st.q[i]=Math.max(0,Math.min(99,st.q[i]+ +b.dataset.d));order()}};
+$('#shop').oninput=order;$('#clear').onclick=()=>{st.q=[0,0,0];order()};
+const copy=async(b,t)=>{const o=b.dataset.o??=b.textContent;try{await navigator.clipboard.writeText(t);b.textContent='Copied'}catch{b.textContent='Couldn’t copy'}setTimeout(()=>b.textContent=o,1600)};
+$('#copy').onclick=e=>copy(e.target,text());$$('[data-copy]').forEach(b=>b.onclick=()=>copy(b,b.dataset.copy));
+const note=()=>{const n=$('#fn1').value.trim(),c=$('#fc').value.trim(),m=$('#fm').value.trim();return `Hi Aswin,${n?` I’m ${n}`:''}${n&&c?` from ${c}`:''}${n?'.':''} ${m||'I saw your portfolio and would like to talk.'}`};
+const wa=()=>$('#wa').href='https://wa.me/917907227637?text='+encodeURIComponent(note());
+$('#hi').oninput=wa;$('#hi').onsubmit=e=>e.preventDefault();$('#cm').onclick=e=>copy(e.target,note());
+const tick=()=>$('#clock').textContent=new Date().toLocaleTimeString('en-IN',{timeZone:'Asia/Kolkata',hour:'numeric',minute:'2-digit'});tick();setInterval(tick,2e4);
+
+/* ---------- journey line ---------- */
+const way=$('#way'),road=$('#road');
+const pave=()=>{const b=road.getBoundingClientRect(),p=$$('.dot').map(d=>{const r=d.getBoundingClientRect();return[r.left-b.left+r.width/2,r.top-b.top+r.height/2]});if(!p.length)return;const v=p[1][0]-p[0][0]<9;way.setAttribute('d',p.reduce((s,q,i)=>{if(!i)return`M${q}`;const o=p[i-1],h=(q[0]-o[0])/2;return s+(v?`L${q}`:`C${o[0]+h},${o[1]} ${q[0]-h},${q[1]} ${q}`)},'')+(v?'':`h${b.width-p.at(-1)[0]}`));run()};
+const run=()=>{const r=road.getBoundingClientRect(),f=(innerHeight*.78-r.top)/r.height;way.style.strokeDashoffset=calm?0:1-Math.max(0,Math.min(1,f))};
+const ro=new ResizeObserver(()=>{pave();place()});ro.observe(road);ro.observe(orb);
+const links=$$('nav a:not(.me)');
+addEventListener('scroll',()=>{run();let on='';links.forEach(a=>{if($(a.hash).getBoundingClientRect().top<innerHeight*.45)on=a.hash});links.forEach(a=>a.classList.toggle('on',a.hash===on));if(!calm&&scrollY<innerHeight&&innerWidth>860)$('.face').style.translate=`0 ${scrollY*.12}px`},{passive:true});
+
+/* ---------- the crew ---------- */
+const A=[['SEO','#ffd166'],['Meta Ads','#7fb0ff'],['Google Ads','#7ee081'],['Copy','#ff9db5'],['Creative','#cba6ff'],['Video','#ffae6b'],['Web','#5fe0d6'],['Analytics','#d8f05a']];
+const stage=$('#stage'),small=innerWidth<700;let io;
+const crew=A.map(([n,c],i)=>{const e=document.createElement('div');e.className='cur';e.style.setProperty('--c',c);e.innerHTML=`<svg viewBox="0 0 17 19"><path d="M1 1l5 16 3.4-6.4L16 8z" fill="${c}" stroke="#160c09"/></svg><b>${n}</b><i></i>`;stage.append(e);return{e,i,busy:0,say:e.lastChild,x:0,y:0}});
+const pos=(k,o)=>gsap.to(k.e,{overwrite:'auto',ease:'power2.inOut',...o});
+const rest=k=>{if(calm||k.busy)return;if(small){gsap.to(k.e,{opacity:0,duration:.4});return}const p=gap();if(!p){gsap.to(k.e,{opacity:0,duration:.5});k.t=setTimeout(()=>rest(k),1500);return}pos(k,{x:p[0],y:p[1]+scrollY,opacity:.85,duration:rnd(1.2,2.2),onComplete:()=>k.t=setTimeout(()=>rest(k),rnd(2500,6000))})};
+/* finds an empty spot on screen, so a resting cursor never covers words */
+const gap=()=>{for(let n=0;n<24;n++){const x=rnd(10,innerWidth-130),y=rnd(90,innerHeight-60);if([[0,0],[55,22],[115,22],[55,40]].every(([a,b])=>{const e=document.elementFromPoint(x+a,y+b);return e&&!e.closest('[data-b],nav,h1,.face,button,a,canvas,.cap,.facts,.intro p,.end,.name')}))return[x,y]}};
+let turn=0;
+const free=()=>{for(let n=0;n<crew.length;n++){const k=crew[turn++%crew.length];if(!k.busy)return k}};
+const show=el=>{el.classList.add('ok');if(window.gsap)gsap.set(el,{clearProps:'opacity,filter,clipPath'})};
+const build=el=>{if(el.classList.contains('ok')||el.dataset.w)return;const k=!calm&&free();if(!k)return show(el);
+el.dataset.w=1;k.busy=1;clearTimeout(k.t);gsap.killTweensOf(k.e);
+const r=el.getBoundingClientRect(),pad=small?6:10,x=Math.max(3,r.left-pad),y=r.top+scrollY-pad,w=Math.min(r.width+pad*2,innerWidth-x-4),h=r.height+pad*2,head=/^H\d/.test(el.tagName);
+const f=document.createElement('div');f.className='fr';f.innerHTML=`<u>${el.dataset.b}</u><s></s>`;stage.append(f);gsap.set(f,{x,y,width:0,height:0,opacity:0});
+const z=f.lastChild,cx=Math.min(x+w,innerWidth-(small?120:170));
+if(+gsap.getProperty(k.e,'opacity')<.1)gsap.set(k.e,{x:x+rnd(-60,120),y:y+rnd(60,160)});
+gsap.timeline({onComplete(){f.remove();delete el.dataset.w;show(el);k.busy=0;k.say.textContent='';rest(k)}})
+.call(()=>k.say.textContent='framing').to(k.e,{x,y,opacity:1,duration:.32,ease:'power3.out'}).set(f,{opacity:1})
+.to(f,{width:w,height:h,duration:.42,ease:'power2.inOut',onUpdate(){z.textContent=Math.round(f.offsetWidth)+' × '+Math.round(f.offsetHeight)}})
+.to(k.e,{x:cx,y:y+h,duration:.42,ease:'power2.inOut'},'<')
+.call(()=>k.say.textContent=head?'typing':'filling in')
+.fromTo(el,head?{opacity:1,clipPath:'inset(-10% 100% -10% 0)'}:{opacity:0,filter:'blur(14px)'},head?{clipPath:'inset(-10% -4% -10% 0)',duration:.55,ease:'steps(12)'}:{opacity:1,filter:'blur(0px)',duration:.55},'>-.05')
+.to(k.e,{x:Math.min(x+w*.6,innerWidth-170),y:y+h*.7,duration:.5},'<')
+.to(f,{opacity:0,duration:.35},'>-.1')};
+/* sends one named cursor to something the visitor just used */
+const call=(i,el,say)=>{const k=crew[i];if(calm||k.busy)return;k.busy=1;clearTimeout(k.t);const r=el.getBoundingClientRect();k.say.textContent=say;if(small)gsap.set(k.e,{x:innerWidth*.6,y:r.top+scrollY+120});pos(k,{x:Math.min(r.right+6,innerWidth-190),y:r.top+scrollY+r.height*.4,opacity:1,duration:.5,onComplete:()=>setTimeout(()=>{k.busy=0;k.say.textContent='';rest(k)},1500)})};
+const watch=()=>{io?.disconnect();io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){io.unobserve(e.target);build(e.target)}else if(e.boundingClientRect.bottom<0){io.unobserve(e.target);show(e.target)}}),{rootMargin:'0px'});$$('[data-b]').forEach(e=>io.observe(e))};
+const still=()=>{calm=true;io?.disconnect();if(window.gsap)gsap.globalTimeline.getChildren().forEach(t=>t.kill());$$('.fr').forEach(f=>f.remove());root.classList.remove('live');root.classList.add('still');$$('[data-b]').forEach(show);$$('#home .name path,.face,.face img').forEach(e=>{e.style.removeProperty('opacity');['fill-opacity','stroke-width','stroke-dasharray','stroke-dashoffset','transform'].forEach(p=>e.style.removeProperty(p))});crew.forEach(k=>{clearTimeout(k.t);k.busy=0});$('#skip').hidden=true;run()};
+$('#skip').onclick=still;
+const start=()=>{if(calm)return still();root.classList.add('live');
+const p=$$('#home .name path');
+gsap.timeline({onComplete:watch}).set(p,{strokeWidth:2.5,strokeDasharray:1,strokeDashoffset:1,fillOpacity:0}).set('.face img',{opacity:0,y:60})
+.to(p,{strokeDashoffset:0,duration:.75,stagger:.09,ease:'power1.inOut'}).to(p,{fillOpacity:1,strokeWidth:0,duration:.4,stagger:.07},'.55').to('.face img',{opacity:1,y:0,duration:.8,ease:'power3.out',clearProps:'transform,opacity'},'.95').add(()=>{},'1.5');
+if(scrollY>innerHeight*.5)watch()};
+$('#again').onclick=()=>{if(!window.gsap)return;calm=false;root.classList.remove('still');$('#skip').hidden=false;$$('[data-b]').forEach(e=>{e.classList.remove('ok');delete e.dataset.w});scrollTo({top:0,behavior:'instant'});start();swarm()};
+
+/* ---------- swarm ---------- */
+const cv=$('#swarm'),g=cv.getContext('2d');let pt=null,on=false,loop=0;
+const bits=Array.from({length:130},(_,i)=>{const r=Math.sqrt((i+.5)/130),a=i*2.39996;return{r,a,x:0,y:0,c:A[i%8][1],k:0}});
+const draw=t=>{const W=cv.clientWidth,H=cv.clientHeight,q=Math.min(2,devicePixelRatio||1);if(cv.width!==W*q){cv.width=W*q;cv.height=H*q}g.setTransform(q,0,0,q,0,0);g.clearRect(0,0,W,H);const R=Math.min(W,H)*.45;
+for(const b of bits){const a=b.a+(calm?0:t/9000),tx=W/2+Math.cos(a)*b.r*R,ty=H/2+Math.sin(a)*b.r*R;if(!b.k){b.x=tx;b.y=ty;b.k=1}let dir=-2.2;if(pt){const dx=b.x-pt.x,dy=b.y-pt.y,d=Math.hypot(dx,dy)||1;if(d<95){b.x+=dx/d*(95-d)*.13;b.y+=dy/d*(95-d)*.13}dir=Math.atan2(pt.y-b.y,pt.x-b.x)}b.x+=(tx-b.x)*.07;b.y+=(ty-b.y)*.07;
+g.save();g.translate(b.x,b.y);g.rotate(dir);g.fillStyle=b.c;g.beginPath();g.moveTo(8,0);g.lineTo(-6,-6);g.lineTo(-2.5,0);g.lineTo(-6,6);g.fill();g.restore()}
+loop=on&&!calm?requestAnimationFrame(draw):0};
+const swarm=()=>{if(!loop)loop=requestAnimationFrame(draw)};
+const see=new IntersectionObserver(e=>{on=e[0].isIntersecting;if(on)swarm()});see.observe(cv);
+cv.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();pt={x:e.clientX-r.left,y:e.clientY-r.top};if(calm)swarm()});cv.addEventListener('pointerleave',()=>pt=null);
+
+/* ---------- boot, keeping what a visitor typed when the page updates ---------- */
+const F=['shop','fn1','fc','fm'],hot=window.claude?.hot;
+hot?.snapshot?.(()=>({st,goal,f:F.map(i=>$('#'+i).value)}));
+const boot=d=>{if(d?.st){Object.assign(st,d.st);goal=d.goal||0;rot=goal;d.f?.forEach((v,i)=>$('#'+F[i]).value=v)}pick();place();ads();order();wa();pave();document.fonts?.ready.then(pave);start()};
+hot?.ready?hot.ready(boot):boot(hot?.data);
+}
+</script>
+</body>
+</html>
